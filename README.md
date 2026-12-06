@@ -1,5 +1,3 @@
-<h2 align="center"><strong>i do stuff.</strong></h2>
-
 > **INTERFERENCE** *[Medium: Success]* — the demo worked. now run it again with half the state missing.
 
 cs undergrad | low-level bizarre adventure | parálogos
