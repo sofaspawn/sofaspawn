@@ -7,7 +7,7 @@ i build terminal tools and backend software, mostly in rust, python, and go. lat
 ### things i've built
 
 - [zmux](https://github.com/thinkter/zmux) — rust terminal workspaces you can switch between without killing your shells.
-- [shellshare](https://github.com/GDGVIT/p2p-share-backend) — a rust cli where a tracker finds the peer and tcp carries the file.
+- [shellshare](https://github.com/sofaspawn/shellshare) — a rust cli where a tracker finds the peer and tcp carries the file.
 - [pxlate](https://github.com/sofaspawn/pxlate-web) — a rust pixel-art tool that made its way into the browser. [try it](https://pxlate-web.vercel.app/)
 - [signalpost](https://github.com/sofaspawn/signalpost_agent) — company records with a source for every fact and tests for when the registry goes quiet.
 
